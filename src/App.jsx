@@ -72,7 +72,7 @@ const shootingRoutes = [
 ]
 
 function Logo({ footer = false }) {
-  return <span className={`logo ${footer ? 'footer-logo' : ''}`}><img src="/new-horizons-logo.png" alt=""/><span className="logo-wordmark">New Horizons</span></span>
+  return <span className={`logo ${footer ? 'footer-logo' : ''}`}><img src="/new-horizons-logo.png" alt=""/>{footer && <span className="logo-wordmark">New Horizons</span>}</span>
 }
 
 function WhatsAppIcon() {
