@@ -37,7 +37,7 @@ const services = [
   },
 ]
 
-const markets = [
+/*const markets = [
   { name: 'Eritrea', lat: 15.1794, lng: 39.7823, color: '#f08a24' },
   { name: 'UAE', lat: 23.4241, lng: 53.8478, color: '#ffb13b' },
   { name: 'Uganda', lat: 1.3733, lng: 32.2903, color: '#d9691d' },
@@ -70,7 +70,7 @@ const shootingRoutes = [
   { startLat: -30.5595, startLng: 22.9375, endLat: 51.1657, endLng: 10.4515, speed: 1180 },
   { startLat: 19.076, startLng: 72.8777, endLat: 13.7563, endLng: 100.5018, speed: 820 },
 ]
-
+*/
 function Logo({ footer = false }) {
   return <span className={`logo ${footer ? 'footer-logo' : ''}`}><img src="/new-horizons-logo.png" alt=""/>{footer && <span className="logo-wordmark">New Horizons</span>}</span>
 }
@@ -327,8 +327,8 @@ export default function App() {
           <div className="globe-copy">
             <p className="eyebrow">Our global reach</p>
             <h2>A network built<br/>to <em>move.</em></h2>
-            <p>Our partner, technology and logistics network connects opportunity across Africa, Europe, the Middle East, Asia and North America.</p>
-            <div className="region-list"><span>Africa</span><span>Middle East</span><span>Europe</span><span>Asia</span><span>North America</span></div>
+            <p>Our integrated partner, technology and logistics network facilitates connections and drives business forward.</p>
+            <div className="region-list"></div>
           </div>
           <WorldGlobe />
         </div>
