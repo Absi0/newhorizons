@@ -332,9 +332,7 @@ export default function App() {
           </div>
           <WorldGlobe />
         </div>
-        <div className="market-ticker" aria-label="Markets in the New Horizons network">
-          <div className="market-track" aria-hidden="true">{[...markets.slice(0, 14), ...markets.slice(0, 14)].map((market, index) => <span key={`${market.name}-${index}`}><i style={{ background: market.color }}/>{market.name}</span>)}</div>
-        </div>
+        
       </section>
 
     </main>
